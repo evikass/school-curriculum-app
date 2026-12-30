@@ -1,0 +1,141 @@
+<svg viewBox="0 0 500 350" xmlns="http://www.w3.org/2000/svg">
+  <!-- Фон -->
+  <rect width="500" height="350" fill="#f0f4f8"/>
+  
+  <!-- Заголовок -->
+  <text x="250" y="40" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#2c3e50">ФИЗИКА · 7 КЛАСС</text>
+  
+  <!-- Основной блок - тело -->
+  <g id="body">
+    <rect x="150" y="200" width="200" height="80" rx="10" fill="#3498db" stroke="#2980b9" stroke-width="2"/>
+    <rect x="170" y="210" width="160" height="60" rx="5" fill="#5dade2"/>
+    <text x="250" y="245" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="white">Тело</text>
+  </g>
+  
+  <!-- Сила F1 -->
+  <g id="force1">
+    <line x1="100" y1="150" x2="150" y2="200" stroke="#e74c3c" stroke-width="4" marker-end="url(#arrowRed)"/>
+    <text x="80" y="140" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#e74c3c">F₁</text>
+    <text x="70" y="125" font-family="Arial, sans-serif" font-size="14" fill="#e74c3c">50 Н</text>
+  </g>
+  
+  <!-- Сила F2 -->
+  <g id="force2">
+    <line x1="400" y1="150" x2="350" y2="200" stroke="#27ae60" stroke-width="4" marker-end="url(#arrowGreen)"/>
+    <text x="410" y="140" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#27ae60">F₂</text>
+    <text x="410" y="125" font-family="Arial, sans-serif" font-size="14" fill="#27ae60">30 Н</text>
+  </g>
+  
+  <!-- Равнодействующая R -->
+  <g id="resultant">
+    <line x1="250" y1="100" x2="250" y2="200" stroke="#f39c12" stroke-width="5" marker-end="url(#arrowOrange)"/>
+    <text x="260" y="90" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#f39c12">R</text>
+    <text x="260" y="75" font-family="Arial, sans-serif" font-size="16" fill="#f39c12">40 Н</text>
+  </g>
+  
+  <!-- Сила тяжести -->
+  <g id="gravity">
+    <line x1="250" y1="280" x2="250" y2="350" stroke="#8e44ad" stroke-width="3" stroke-dasharray="5,5" marker-end="url(#arrowPurple)"/>
+    <text x="260" y="320" font-family="Arial, sans-serif" font-size="14" fill="#8e44ad">G</text>
+  </g>
+  
+  <!-- Нормальная реакция -->
+  <g id="normal">
+    <line x1="250" y1="350" x2="250" y2="280" stroke="#16a085" stroke-width="3" stroke-dasharray="5,5" marker-end="url(#arrowTeal)"/>
+    <text x="260" y="310" font-family="Arial, sans-serif" font-size="14" fill="#16a085">N</text>
+  </g>
+  
+  <!-- Опора -->
+  <g id="support">
+    <rect x="150" y="350" width="200" height="20" fill="#34495e"/>
+    <polygon points="150,350 250,320 350,350" fill="#2c3e50"/>
+  </g>
+  
+  <!-- Сетка для векторов -->
+  <g id="grid" opacity="0.1">
+    <line x1="0" y1="50" x2="500" y2="50" stroke="#95a5a6" stroke-width="1"/>
+    <line x1="0" y1="100" x2="500" y2="100" stroke="#95a5a6" stroke-width="1"/>
+    <line x1="0" y1="150" x2="500" y2="150" stroke="#95a5a6" stroke-width="1"/>
+    <line x1="0" y1="200" x2="500" y2="200" stroke="#95a5a6" stroke-width="1"/>
+    <line x1="0" y1="250" x2="500" y2="250" stroke="#95a5a6" stroke-width="1"/>
+    <line x1="0" y1="300" x2="500" y2="300" stroke="#95a5a6" stroke-width="1"/>
+    <line x1="50" y1="0" x2="50" y2="350" stroke="#95a5a6" stroke-width="1"/>
+    <line x1="100" y1="0" x2="100" y2="350" stroke="#95a5a6" stroke-width="1"/>
+    <line x1="150" y1="0" x2="150" y2="350" stroke="#95a5a6" stroke-width="1"/>
+    <line x1="200" y1="0" x2="200" y2="350" stroke="#95a5a6" stroke-width="1"/>
+    <line x1="250" y1="0" x2="250" y2="350" stroke="#95a5a6" stroke-width="1"/>
+    <line x1="300" y1="0" x2="300" y2="350" stroke="#95a5a6" stroke-width="1"/>
+    <line x1="350" y1="0" x2="350" y2="350" stroke="#95a5a6" stroke-width="1"/>
+    <line x1="400" y1="0" x2="400" y2="350" stroke="#95a5a6" stroke-width="1"/>
+    <line x1="450" y1="0" x2="450" y2="350" stroke="#95a5a6" stroke-width="1"/>
+  </g>
+  
+  <!-- Уравнение равнодействующей -->
+  <g id="formula">
+    <rect x="150" y="60" width="200" height="30" rx="5" fill="white" stroke="#bdc3c7" stroke-width="1"/>
+    <text x="250" y="80" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#2c3e50">R = √(F₁² + F₂²)</text>
+  </g>
+  
+  <!-- Дополнительно: угол между силами -->
+  <g id="angle">
+    <path d="M 220 200 A 30 30 0 0 0 280 200" fill="none" stroke="#7f8c8d" stroke-width="2"/>
+    <text x="250" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#7f8c8d">α</text>
+  </g>
+  
+  <!-- Оси координат -->
+  <g id="axes">
+    <line x1="50" y1="200" x2="450" y2="200" stroke="#34495e" stroke-width="2" marker-end="url(#arrowBlack)"/>
+    <line x1="250" y1="300" x2="250" y2="50" stroke="#34495e" stroke-width="2" marker-end="url(#arrowBlack)"/>
+    <text x="460" y="205" font-family="Arial, sans-serif" font-size="14" fill="#34495e">X</text>
+    <text x="255" y="45" font-family="Arial, sans-serif" font-size="14" fill="#34495e">Y</text>
+  </g>
+  
+  <!-- Компоненты сил -->
+  <g id="components">
+    <line x1="250" y1="200" x2="200" y2="150" stroke="#e74c3c" stroke-width="2" stroke-dasharray="3,3" opacity="0.5"/>
+    <line x1="250" y1="200" x2="300" y2="150" stroke="#27ae60" stroke-width="2" stroke-dasharray="3,3" opacity="0.5"/>
+  </g>
+  
+  <!-- Номера страниц -->
+  <g id="page-numbers">
+    <text x="30" y="330" font-family="Arial, sans-serif" font-size="12" fill="#7f8c8d">1</text>
+    <text x="470" y="330" font-family="Arial, sans-serif" font-size="12" fill="#7f8c8d">1</text>
+  </g>
+  
+  <!-- Декоративные элементы -->
+  <g id="decorations">
+    <circle cx="30" cy="30" r="5" fill="#3498db" opacity="0.3"/>
+    <circle cx="470" cy="30" r="5" fill="#e74c3c" opacity="0.3"/>
+    <circle cx="30" cy="320" r="5" fill="#27ae60" opacity="0.3"/>
+    <circle cx="470" cy="320" r="5" fill="#f39c12" opacity="0.3"/>
+  </g>
+  
+  <!-- Определение -->
+  <g id="definition">
+    <rect x="50" y="90" width="400" height="50" rx="5" fill="white" fill-opacity="0.9" stroke="#bdc3c7" stroke-width="1"/>
+    <text x="60" y="110" font-family="Arial, sans-serif" font-size="12" fill="#2c3e50">Равнодействующая - </text>
+    <text x="60" y="125" font-family="Arial, sans-serif" font-size="12" fill="#2c3e50">векторная сумма всех сил, действующих на тело</text>
+  </g>
+  
+  <!-- Маркеры стрелок -->
+  <defs>
+    <marker id="arrowRed" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#e74c3c"/>
+    </marker>
+    <marker id="arrowGreen" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#27ae60"/>
+    </marker>
+    <marker id="arrowOrange" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#f39c12"/>
+    </marker>
+    <marker id="arrowPurple" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#8e44ad"/>
+    </marker>
+    <marker id="arrowTeal" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#16a085"/>
+    </marker>
+    <marker id="arrowBlack" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#34495e"/>
+    </marker>
+  </defs>
+</svg>
