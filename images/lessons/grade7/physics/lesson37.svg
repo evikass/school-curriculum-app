@@ -1,0 +1,178 @@
+<svg viewBox="0 0 500 350" xmlns="http://www.w3.org/2000/svg">
+  <!-- Фон -->
+  <rect width="500" height="350" fill="#f0f4f8"/>
+  
+  <!-- Заголовок -->
+  <text x="250" y="35" font-family="Arial, sans-serif" font-size="24" font-weight="bold" text-anchor="middle" fill="#2c3e50">ФИЗИКА · 7 КЛАСС</text>
+  
+  <!-- Подзаголовок -->
+  <text x="250" y="60" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" fill="#34495e">Простые механизмы. Рычаг. Момент силы</text>
+  
+  <!-- Опорная точка (шарнир) -->
+  <circle cx="250" cy="200" r="8" fill="#e74c3c" stroke="#c0392b" stroke-width="2"/>
+  <rect x="240" y="205" width="20" height="15" fill="#95a5a6" stroke="#7f8c8d" stroke-width="1"/>
+  
+  <!-- Основная линия рычага -->
+  <line x1="100" y1="200" x2="400" y2="200" stroke="#34495e" stroke-width="4"/>
+  
+  <!-- Точка приложения силы слева -->
+  <circle cx="150" cy="200" r="6" fill="#3498db" stroke="#2980b9" stroke-width="2"/>
+  
+  <!-- Точка приложения силы справа -->
+  <circle cx="350" cy="200" r="6" fill="#e74c3c" stroke="#c0392b" stroke-width="2"/>
+  
+  <!-- Вектор силы слева (F1) -->
+  <g>
+    <line x1="150" y1="200" x2="150" y2="140" stroke="#3498db" stroke-width="3" marker-end="url(#arrowblue)"/>
+    <text x="150" y="130" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#2980b9">F₁</text>
+  </g>
+  
+  <!-- Вектор силы справа (F2) -->
+  <g>
+    <line x1="350" y1="200" x2="350" y2="260" stroke="#e74c3c" stroke-width="3" marker-end="url(#arrowred)"/>
+    <text x="350" y="275" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#c0392b">F₂</text>
+  </g>
+  
+  <!-- Отметки длин плеч -->
+  <g>
+    <!-- Левое плечо -->
+    <line x1="150" y1="195" x2="150" y2="185" stroke="#2c3e50" stroke-width="2"/>
+    <line x1="250" y1="195" x2="250" y2="185" stroke="#2c3e50" stroke-width="2"/>
+    <line x1="150" y1="190" x2="250" y2="190" stroke="#2c3e50" stroke-width="1" stroke-dasharray="2,2"/>
+    <text x="200" y="182" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#2c3e50">L₁</text>
+    
+    <!-- Правое плечо -->
+    <line x1="250" y1="195" x2="250" y2="185" stroke="#2c3e50" stroke-width="2"/>
+    <line x1="350" y1="195" x2="350" y2="185" stroke="#2c3e50" stroke-width="2"/>
+    <line x1="250" y1="190" x2="350" y2="190" stroke="#2c3e50" stroke-width="1" stroke-dasharray="2,2"/>
+    <text x="300" y="182" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#2c3e50">L₂</text>
+  </g>
+  
+  <!-- Уравнение момента силы -->
+  <g transform="translate(250, 100)">
+    <rect x="-80" y="-15" width="160" height="30" fill="#ecf0f1" stroke="#bdc3c7" stroke-width="1" rx="5"/>
+    <text x="0" y="5" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#2c3e50">M = F × L</text>
+  </g>
+  
+  <!-- Уравнение равновесия -->
+  <g transform="translate(250, 300)">
+    <rect x="-100" y="-15" width="200" height="30" fill="#ecf0f1" stroke="#bdc3c7" stroke-width="1" rx="5"/>
+    <text x="0" y="5" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#2c3e50">M₁ = M₂ → F₁L₁ = F₂L₂</text>
+  </g>
+  
+  <!-- Пример 1: Ножницы -->
+  <g transform="translate(50, 50)">
+    <g transform="rotate(-20)">
+      <line x1="0" y1="0" x2="0" y2="40" stroke="#7f8c8d" stroke-width="3"/>
+      <line x1="-15" y1="40" x2="15" y2="40" stroke="#7f8c8d" stroke-width="3"/>
+      <line x1="-15" y1="40" x2="-5" y2="55" stroke="#7f8c8d" stroke-width="2"/>
+      <line x1="15" y1="40" x2="5" y2="55" stroke="#7f8c8d" stroke-width="2"/>
+    </g>
+    <text x="0" y="75" font-family="Arial, sans-serif" font-size="10" text-anchor="middle" fill="#7f8c8d">Ножницы</text>
+  </g>
+  
+  <!-- Пример 2: Ключ -->
+  <g transform="translate(100, 50)">
+    <rect x="0" y="0" width="30" height="8" fill="#95a5a6" rx="2"/>
+    <rect x="30" y="-4" width="4" height="16" fill="#95a5a6"/>
+    <circle cx="20" cy="4" r="2" fill="#7f8c8d"/>
+    <text x="17" y="20" font-family="Arial, sans-serif" font-size="10" text-anchor="middle" fill="#7f8c8d">Ключ</text>
+  </g>
+  
+  <!-- Пример 3: Тачка -->
+  <g transform="translate(150, 50)">
+    <rect x="0" y="10" width="40" height="15" fill="#95a5a6" rx="2"/>
+    <circle cx="10" cy="25" r="5" fill="#7f8c8d"/>
+    <circle cx="30" cy="25" r="5" fill="#7f8c8d"/>
+    <rect x="40" y="5" width="3" height="20" fill="#7f8c8d"/>
+    <line x1="43" y1="5" x2="53" y2="-5" stroke="#7f8c8d" stroke-width="3"/>
+    <text x="20" y="40" font-family="Arial, sans-serif" font-size="10" text-anchor="middle" fill="#7f8c8d">Тачка</text>
+  </g>
+  
+  <!-- Указатель на примеры -->
+  <g>
+    <path d="M 80 70 L 80 85" stroke="#95a5a6" stroke-width="1" marker-end="url(#arrowgray)"/>
+    <text x="80" y="100" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" fill="#7f8c8d">Примеры рычагов</text>
+  </g>
+  
+  <!-- Пояснение момента силы -->
+  <g transform="translate(350, 80)">
+    <rect x="-60" y="-20" width="120" height="80" fill="#fff" stroke="#bdc3c7" stroke-width="1" rx="5"/>
+    <text x="0" y="-5" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#2c3e50">Момент силы:</text>
+    <text x="0" y="10" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" fill="#34495e">Вращательный</text>
+    <text x="0" y="25" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" fill="#34495e">эффект силы</text>
+    <text x="0" y="45" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" fill="#34495e">вращения</text>
+  </g>
+  
+  <!-- Определение рычага -->
+  <g transform="translate(250, 240)">
+    <rect x="-70" y="-10" width="140" height="40" fill="#e8f6f3" stroke="#27ae60" stroke-width="1" rx="5"/>
+    <text x="0" y="5" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" fill="#27ae60">Твердое тело,</text>
+    <text x="0" y="18" font-family="Arial, sans-serif" font-size="11" text-anchor="middle" fill="#27ae60">способное вращаться</text>
+  </g>
+  
+  <!-- Вспомогательные элементы для украшения -->
+  <g opacity="0.3">
+    <circle cx="30" cy="320" r="15" fill="#3498db" opacity="0.2"/>
+    <circle cx="470" cy="30" r="10" fill="#e74c3c" opacity="0.2"/>
+    <circle cx="450" cy="330" r="12" fill="#f39c12" opacity="0.2"/>
+  </g>
+  
+  <!-- Дополнительные обозначения -->
+  <g>
+    <text x="120" y="220" font-family="Arial, sans-serif" font-size="10" fill="#7f8c8d">Точка опоры</text>
+    <line x1="120" y1="215" x2="242" y2="208" stroke="#95a5a6" stroke-width="1" stroke-dasharray="2,2"/>
+  </g>
+  
+  <!-- Знак равновесия -->
+  <g transform="translate(250, 170)">
+    <text font-family="Arial, sans-serif" font-size="20" text-anchor="middle" fill="#27ae60">⚖</text>
+  </g>
+  
+  <!-- Определения -->
+  <g transform="translate(380, 120)">
+    <text font-family="Arial, sans-serif" font-size="9" fill="#7f8c8d">Кратчайшее расстояние</text>
+    <text font-family="Arial, sans-serif" font-size="9" fill="#7f8c8d">от оси вращения</text>
+    <text font-family="Arial, sans-serif" font-size="9" fill="#7f8c8d">до линии действия силы</text>
+  </g>
+  
+  <!-- Определение плеча -->
+  <g transform="translate(100, 120)">
+    <text font-family="Arial, sans-serif" font-size="9" fill="#7f8c8d">Плечо силы -</text>
+    <text font-family="Arial, sans-serif" font-size="9" fill="#7f8c8d">расстояние от оси</text>
+    <text font-family="Arial, sans-serif" font-size="9" fill="#7f8c8d">вращения до точки</text>
+    <text font-family="Arial, sans-serif" font-size="9" fill="#7f8c8d">приложения силы</text>
+  </g>
+  
+  <!-- Маркеры стрелок -->
+  <defs>
+    <marker id="arrowblue" markerWidth="10" markerHeight="10" refX="0" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#3498db"/>
+    </marker>
+    <marker id="arrowred" markerWidth="10" markerHeight="10" refX="0" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#e74c3c"/>
+    </marker>
+    <marker id="arrowgray" markerWidth="8" markerHeight="8" refX="0" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L7,3 z" fill="#95a5a6"/>
+    </marker>
+  </defs>
+  
+  <!-- Дополнительные элементы для увеличения размера -->
+  <g opacity="0.1">
+    <rect x="20" y="20" width="40" height="40" fill="#3498db" rx="5"/>
+    <rect x="440" y="20" width="40" height="40" fill="#e74c3c" rx="5"/>
+    <rect x="20" y="290" width="40" height="40" fill="#27ae60" rx="5"/>
+    <rect x="440" y="290" width="40" height="40" fill="#f39c12" rx="5"/>
+  </g>
+  
+  <!-- Линии сетки для образовательного контекста -->
+  <g opacity="0.1">
+    <line x1="0" y1="100" x2="500" y2="100" stroke="#95a5a6" stroke-width="1"/>
+    <line x1="0" y1="150" x2="500" y2="150" stroke="#95a5a6" stroke-width="1"/>
+    <line x1="0" y1="250" x2="500" y2="250" stroke="#95a5a6" stroke-width="1"/>
+    <line x1="100" y1="0" x2="100" y2="350" stroke="#95a5a6" stroke-width="1"/>
+    <line x1="200" y1="0" x2="200" y2="350" stroke="#95a5a6" stroke-width="1"/>
+    <line x1="300" y1="0" x2="300" y2="350" stroke="#95a5a6" stroke-width="1"/>
+    <line x1="400" y1="0" x2="400" y2="350" stroke="#95a5a6" stroke-width="1"/>
+  </g>
+</svg>
