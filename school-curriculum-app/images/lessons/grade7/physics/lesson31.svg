@@ -1,0 +1,118 @@
+<svg viewBox="0 0 500 350" xmlns="http://www.w3.org/2000/svg">
+  <!-- Фон -->
+  <rect width="500" height="350" fill="#f8f9fa"/>
+  
+  <!-- Заголовок -->
+  <text x="250" y="35" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#2c3e50">ФИЗИКА · 7 КЛАСС</text>
+  
+  <!-- Основной сосуд (слева) -->
+  <g id="vessel1">
+    <path d="M 80 80 L 80 180 Q 80 190 90 190 L 140 190 Q 150 190 150 180 L 150 80 Z" fill="none" stroke="#34495e" stroke-width="3"/>
+    <rect x="75" y="75" width="60" height="10" fill="#34495e" rx="2"/>
+    
+    <!-- Жидкость в сосуде -->
+    <path d="M 85 100 L 85 175 Q 85 180 90 180 L 140 180 Q 145 180 145 175 L 145 100 Z" fill="#3498db" opacity="0.7"/>
+    <line x1="85" y1="100" x2="145" y2="100" stroke="#2980b9" stroke-width="2"/>
+  </g>
+  
+  <!-- Сообщающийся канал -->
+  <g id="channel">
+    <rect x="150" y="135" width="200" height="20" fill="#ecf0f1" stroke="#34495e" stroke-width="2"/>
+    <rect x="150" y="135" width="200" height="20" fill="#3498db" opacity="0.5"/>
+    
+    <!-- Уровень жидкости в канале -->
+    <line x1="155" y1="145" x2="345" y2="145" stroke="#2980b9" stroke-width="2"/>
+  </g>
+  
+  <!-- Второй сосуд (справа) -->
+  <g id="vessel2">
+    <path d="M 350 80 L 350 280 Q 350 290 360 290 L 410 290 Q 420 290 420 280 L 420 80 Z" fill="none" stroke="#34495e" stroke-width="3"/>
+    <rect x="345" y="75" width="60" height="10" fill="#34495e" rx="2"/>
+    
+    <!-- Жидкость в сосуде -->
+    <path d="M 355 145 L 355 275 Q 355 280 360 280 L 410 280 Q 415 280 415 275 L 415 145 Z" fill="#3498db" opacity="0.7"/>
+    <line x1="355" y1="145" x2="415" y2="145" stroke="#2980b9" stroke-width="2"/>
+  </g>
+  
+  <!-- Гидравлический пресс -->
+  <g id="press">
+    <!-- Верхний поршень -->
+    <rect x="105" y="50" width="40" height="30" fill="#e74c3c" stroke="#c0392b" stroke-width="2" rx="2"/>
+    <rect x="110" y="55" width="30" height="20" fill="#c0392b" rx="1"/>
+    <text x="125" y="68" text-anchor="middle" font-family="Arial" font-size="12" fill="white" font-weight="bold">F₁</text>
+    
+    <!-- Нижний поршень -->
+    <rect x="375" y="260" width="40" height="30" fill="#27ae60" stroke="#229954" stroke-width="2" rx="2"/>
+    <rect x="380" y="265" width="30" height="20" fill="#229954" rx="1"/>
+    <text x="395" y="278" text-anchor="middle" font-family="Arial" font-size="12" fill="white" font-weight="bold">F₂</text>
+    
+    <!-- Стойки пресса -->
+    <rect x="95" y="45" width="5" height="50" fill="#7f8c8d"/>
+    <rect x="150" y="45" width="5" height="50" fill="#7f8c8d"/>
+    <rect x="365" y="255" width="5" height="50" fill="#7f8c8d"/>
+    <rect x="420" y="255" width="5" height="50" fill="#7f8c8d"/>
+    
+    <!-- Натяжители -->
+    <line x1="100" y1="40" x2="150" y2="40" stroke="#34495e" stroke-width="3"/>
+    <line x1="370" y1="250" x2="420" y2="250" stroke="#34495e" stroke-width="3"/>
+  </g>
+  
+  <!-- Подписи -->
+  <text x="115" y="220" text-anchor="middle" font-family="Arial" font-size="14" fill="#2c3e50">S₁</text>
+  <text x="385" y="305" text-anchor="middle" font-family="Arial" font-size="14" fill="#2c3e50">S₂</text>
+  <text x="115" y="35" text-anchor="middle" font-family="Arial" font-size="12" fill="#7f8c8d">Малое</text>
+  <text x="115" y="25" text-anchor="middle" font-family="Arial" font-size="12" fill="#7f8c8d">пятно</text>
+  <text x="385" y="320" text-anchor="middle" font-family="Arial" font-size="12" fill="#7f8c8d">Большое</text>
+  <text x="385" y="330" text-anchor="middle" font-family="Arial" font-size="12" fill="#7f8c8d">пятно</text>
+  
+  <!-- Стрелки давления -->
+  <g id="pressure-arrows">
+    <!-- Стрелка на верхнем поршне -->
+    <line x1="125" y1="45" x2="125" y2="35" stroke="#e74c3c" stroke-width="2" marker-end="url(#arrowhead-red)"/>
+    
+    <!-- Стрелки на жидкости -->
+    <line x1="50" y1="140" x2="70" y2="140" stroke="#2980b9" stroke-width="2" marker-end="url(#arrowhead-blue)"/>
+    <line x1="30" y1="130" x2="50" y2="130" stroke="#2980b9" stroke-width="2" marker-end="url(#arrowhead-blue)"/>
+    <line x1="430" y1="200" x2="450" y2="200" stroke="#2980b9" stroke-width="2" marker-end="url(#arrowhead-blue)"/>
+    <line x1="430" y1="210" x2="450" y2="210" stroke="#2980b9" stroke-width="2" marker-end="url(#arrowhead-blue)"/>
+  </g>
+  
+  <!-- Формула закона Паскаля -->
+  <g id="formula">
+    <rect x="180" y="290" width="140" height="40" fill="white" stroke="#34495e" stroke-width="2" rx="5"/>
+    <text x="250" y="310" text-anchor="middle" font-family="Arial" font-size="16" fill="#2c3e50">P₁ = P₂</text>
+    <text x="250" y="325" text-anchor="middle" font-family="Arial" font-size="12" fill="#7f8c8d">F₁/S₁ = F₂/S₂</text>
+  </g>
+  
+  <!-- Определение -->
+  <text x="250" y="250" text-anchor="middle" font-family="Arial" font-size="12" fill="#7f8c8d" font-style="italic">Сообщающиеся сосуды</text>
+  
+  <!-- Декоративные элементы -->
+  <g id="decorations">
+    <!-- Капли -->
+    <circle cx="60" cy="150" r="3" fill="#3498db" opacity="0.8"/>
+    <circle cx="55" cy="160" r="2" fill="#3498db" opacity="0.8"/>
+    <circle cx="440" cy="180" r="3" fill="#3498db" opacity="0.8"/>
+    <circle cx="445" cy="190" r="2" fill="#3498db" opacity="0.8"/>
+    
+    <!-- Вспомогательные линии -->
+    <line x1="175" y1="145" x2="185" y2="145" stroke="#2980b9" stroke-width="1" stroke-dasharray="2,2"/>
+    <line x1="315" y1="145" x2="325" y2="145" stroke="#2980b9" stroke-width="1" stroke-dasharray="2,2"/>
+  </g>
+  
+  <!-- Маркеры стрелок -->
+  <defs>
+    <marker id="arrowhead-red" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#e74c3c"/>
+    </marker>
+    <marker id="arrowhead-blue" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#2980b9"/>
+    </marker>
+  </defs>
+  
+  <!-- Указатели -->
+  <g id="indicators">
+    <line x1="125" y1="195" x2="125" y2="210" stroke="#7f8c8d" stroke-width="1" stroke-dasharray="3,3"/>
+    <line x1="385" y1="135" x2="385" y2="150" stroke="#7f8c8d" stroke-width="1" stroke-dasharray="3,3"/>
+  </g>
+</svg>
