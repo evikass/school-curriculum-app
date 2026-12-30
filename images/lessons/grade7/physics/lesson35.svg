@@ -1,0 +1,147 @@
+<svg viewBox="0 0 500 350" xmlns="http://www.w3.org/2000/svg">
+  <!-- Фоновые элементы -->
+  <rect width="500" height="350" fill="#f0f4f8"/>
+  
+  <!-- Заголовок -->
+  <text x="250" y="35" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#1a365d">ФИЗИКА · 7 КЛАСС</text>
+  
+  <!-- Разделительная линия -->
+  <line x1="50" y1="50" x2="450" y2="50" stroke="#2d3748" stroke-width="2"/>
+  
+  <!-- Основной заголовок темы -->
+  <text x="250" y="85" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#2b6cb0">Механическая работа</text>
+  
+  <!-- Формула работы -->
+  <g transform="translate(250, 120)">
+    <rect x="-60" y="-25" width="120" height="50" fill="#e6f3ff" stroke="#3182ce" stroke-width="2" rx="5"/>
+    <text x="0" y="5" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#1a365d">A = F · s</text>
+  </g>
+  
+  <!-- Определение работы -->
+  <g transform="translate(80, 200)">
+    <text font-family="Arial, sans-serif" font-size="14" fill="#2d3748">
+      <tspan x="0" y="0" font-weight="bold">Работа</tspan>
+      <tspan x="0" y="20">— физическая величина,</tspan>
+      <tspan x="0" y="40">характеризующая действие силы</tspan>
+    </text>
+  </g>
+  
+  <!-- Условия выполнения работы -->
+  <g transform="translate(280, 200)">
+    <text font-family="Arial, sans-serif" font-size="14" fill="#2d3748">
+      <tspan x="0" y="0" font-weight="bold">Работа совершается, когда:</tspan>
+      <tspan x="0" y="25">1. Действует сила</tspan>
+      <tspan x="0" y="45">2. Тело перемещается</tspan>
+      <tspan x="0" y="65">3. Угол между F и s ≠ 90°</tspan>
+    </text>
+  </g>
+  
+  <!-- Графическое изображение силы и перемещения -->
+  <g transform="translate(100, 280)">
+    <!-- Вектор силы F -->
+    <line x1="0" y1="30" x2="60" y2="30" stroke="#e53e3e" stroke-width="3" marker-end="url(#arrowhead-red)"/>
+    <text x="65" y="35" font-family="Arial, sans-serif" font-size="14" fill="#e53e3e">F</text>
+    
+    <!-- Вектор перемещения s -->
+    <line x1="0" y1="30" x2="80" y2="60" stroke="#38a169" stroke-width="3" marker-end="url(#arrowhead-green)"/>
+    <text x="85" y="65" font-family="Arial, sans-serif" font-size="14" fill="#38a169">s</text>
+    
+    <!-- Угол θ -->
+    <path d="M 20 30 A 20 20 0 0 1 14 45" stroke="#4a5568" stroke-width="2" fill="none"/>
+    <text x="25" y="40" font-family="Arial, sans-serif" font-size="12" fill="#4a5568">θ</text>
+  </g>
+  
+  <!-- Стрелки для векторов -->
+  <defs>
+    <marker id="arrowhead-red" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#e53e3e"/>
+    </marker>
+    <marker id="arrowhead-green" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#38a169"/>
+    </marker>
+  </defs>
+  
+  <!-- Единицы измерения -->
+  <g transform="translate(350, 280)">
+    <rect x="-50" y="-15" width="100" height="30" fill="#fef3c7" stroke="#f59e0b" stroke-width="2" rx="3"/>
+    <text x="0" y="5" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#92400e">1 Дж = 1 Н·м</text>
+  </g>
+  
+  <!-- Дополнительные элементы оформления -->
+  <circle cx="50" cy="280" r="5" fill="#3182ce"/>
+  <circle cx="450" cy="280" r="5" fill="#3182ce"/>
+  
+  <!-- Дополнительные формулы -->
+  <g transform="translate(250, 320)">
+    <text font-family="Arial, sans-serif" font-size="12" fill="#718096">
+      <tspan x="-80" y="0">A = Fs cos θ</tspan>
+      <tspan x="20" y="0">|A| = |F||s|cos θ</tspan>
+    </text>
+  </g>
+  
+  <!-- Декоративные элементы -->
+  <rect x="30" y="70" width="3" height="3" fill="#cbd5e0" transform="rotate(45 31.5 71.5)"/>
+  <rect x="467" y="70" width="3" height="3" fill="#cbd5e0" transform="rotate(45 468.5 71.5)"/>
+  
+  <!-- Иконка книги -->
+  <g transform="translate(30, 110)">
+    <rect x="0" y="0" width="25" height="20" fill="#4a5568" rx="2"/>
+    <rect x="2" y="2" width="21" height="16" fill="#e2e8f0"/>
+    <line x1="12.5" y1="2" x2="12.5" y2="18" stroke="#4a5568" stroke-width="1"/>
+  </g>
+  
+  <!-- Иконка молотка -->
+  <g transform="translate(445, 110)">
+    <rect x="0" y="10" width="3" height="10" fill="#4a5568"/>
+    <rect x="-5" y="0" width="13" height="8" fill="#4a5568" rx="1"/>
+  </g>
+  
+  <!-- Таблица единиц -->
+  <g transform="translate(250, 160)">
+    <rect x="-70" y="-10" width="140" height="40" fill="#f7fafc" stroke="#cbd5e0" stroke-width="1" rx="3"/>
+    <text x="-60" y="5" font-family="Arial, sans-serif" font-size="12" fill="#4a5568">Джоуль (Дж)</text>
+    <text x="40" y="5" font-family="Arial, sans-serif" font-size="12" fill="#4a5568">Ньютон·метр</text>
+  </g>
+  
+  <!-- Дополнительные математические символы -->
+  <text x="50" y="150" font-family="Arial, sans-serif" font-size="16" fill="#718096">∑</text>
+  <text x="450" y="150" font-family="Arial, sans-serif" font-size="16" fill="#718096">∆</text>
+  
+  <!-- Точечный узор -->
+  <g opacity="0.3">
+    <circle cx="100" cy="250" r="1" fill="#cbd5e0"/>
+    <circle cx="110" cy="250" r="1" fill="#cbd5e0"/>
+    <circle cx="120" cy="250" r="1" fill="#cbd5e0"/>
+    <circle cx="130" cy="250" r="1" fill="#cbd5e0"/>
+    <circle cx="140" cy="250" r="1" fill="#cbd5e0"/>
+    <circle cx="150" cy="250" r="1" fill="#cbd5e0"/>
+    <circle cx="160" cy="250" r="1" fill="#cbd5e0"/>
+    <circle cx="170" cy="250" r="1" fill="#cbd5e0"/>
+    <circle cx="180" cy="250" r="1" fill="#cbd5e0"/>
+    <circle cx="190" cy="250" r="1" fill="#cbd5e0"/>
+    <circle cx="200" cy="250" r="1" fill="#cbd5e0"/>
+    <circle cx="210" cy="250" r="1" fill="#cbd5e0"/>
+    <circle cx="220" cy="250" r="1" fill="#cbd5e0"/>
+    <circle cx="230" cy="250" r="1" fill="#cbd5e0"/>
+    <circle cx="240" cy="250" r="1" fill="#cbd5e0"/>
+    <circle cx="250" cy="250" r="1" fill="#cbd5e0"/>
+    <circle cx="260" cy="250" r="1" fill="#cbd5e0"/>
+    <circle cx="270" cy="250" r="1" fill="#cbd5e0"/>
+    <circle cx="280" cy="250" r="1" fill="#cbd5e0"/>
+    <circle cx="290" cy="250" r="1" fill="#cbd5e0"/>
+    <circle cx="300" cy="250" r="1" fill="#cbd5e0"/>
+    <circle cx="310" cy="250" r="1" fill="#cbd5e0"/>
+    <circle cx="320" cy="250" r="1" fill="#cbd5e0"/>
+    <circle cx="330" cy="250" r="1" fill="#cbd5e0"/>
+    <circle cx="340" cy="250" r="1" fill="#cbd5e0"/>
+    <circle cx="350" cy="250" r="1" fill="#cbd5e0"/>
+    <circle cx="360" cy="250" r="1" fill="#cbd5e0"/>
+    <circle cx="370" cy="250" r="1" fill="#cbd5e0"/>
+    <circle cx="380" cy="250" r="1" fill="#cbd5e0"/>
+    <circle cx="390" cy="250" r="1" fill="#cbd5e0"/>
+    <circle cx="400" cy="250" r="1" fill="#cbd5e0"/>
+  </g>
+  
+  <!-- Номер урока -->
+  <text x="250" y="340" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#a0aec0">Урок 15</text>
+</svg>
