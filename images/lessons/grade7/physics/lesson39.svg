@@ -1,0 +1,126 @@
+<svg viewBox="0 0 500 350" xmlns="http://www.w3.org/2000/svg">
+  <!-- Фоновый градиент -->
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#e3f2fd;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#bbdefb;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="kineticGrad" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" style="stop-color:#ff6b6b;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ff8787;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="potentialGrad" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" style="stop-color:#4ecdc4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#44a3aa;stop-opacity:1" />
+    </linearGradient>
+    
+    <filter id="shadow">
+      <feDropShadow dx="2" dy="2" stdDeviation="3" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  
+  <!-- Фон -->
+  <rect width="500" height="350" fill="url(#bg)"/>
+  
+  <!-- Заголовок -->
+  <text x="250" y="30" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#1565c0">ФИЗИКА · 7 КЛАСС</text>
+  
+  <!-- Основной заголовок -->
+  <text x="250" y="60" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#0d47a1">Энергия</text>
+  
+  <!-- Разделительная линия -->
+  <line x1="50" y1="75" x2="450" y2="75" stroke="#1976d2" stroke-width="2"/>
+  
+  <!-- Кинетическая энергия секция -->
+  <g id="kinetic">
+    <!-- Фон для кинетической энергии -->
+    <rect x="50" y="90" width="180" height="220" rx="10" fill="url(#kineticGrad)" opacity="0.2" filter="url(#shadow)"/>
+    
+    <!-- Иконка движения (стрелки) -->
+    <g transform="translate(140, 110)">
+      <path d="M -30 0 L -10 0 M -10 0 L -15 -5 M -10 0 L -15 5" stroke="#ff6b6b" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <path d="M 30 0 L 10 0 M 10 0 L 15 -5 M 10 0 L 15 5" stroke="#ff6b6b" stroke-width="3" fill="none" stroke-linecap="round"/>
+    </g>
+    
+    <!-- Заголовок -->
+    <text x="140" y="150" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#c62828">Кинетическая энергия</text>
+    
+    <!-- Формула -->
+    <text x="140" y="180" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#d32f2f">E<sub>к</sub> = ½mv²</text>
+    
+    <!-- Пример шарика -->
+    <circle cx="140" cy="220" r="15" fill="#ff8a80" stroke="#ff5722" stroke-width="2"/>
+    <path d="M 140 220 L 170 200" stroke="#ff5722" stroke-width="3" stroke-linecap="round" marker-end="url(#arrowRed)"/>
+    
+    <!-- Стрелка маркер -->
+    <defs>
+      <marker id="arrowRed" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+        <path d="M0,0 L0,6 L9,3 z" fill="#ff5722"/>
+      </marker>
+    </defs>
+    
+    <!-- Текст пояснение -->
+    <text x="140" y="265" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#bf360c">Энергия движения</text>
+  </g>
+  
+  <!-- Стрелка разделения -->
+  <path d="M 250 200 L 250 180 L 245 185 M 250 180 L 255 185" stroke="#455a64" stroke-width="2" fill="none" stroke-linecap="round"/>
+  
+  <!-- Потенциальная энергия секция -->
+  <g id="potential">
+    <!-- Фон для потенциальной энергии -->
+    <rect x="270" y="90" width="180" height="220" rx="10" fill="url(#potentialGrad)" opacity="0.2" filter="url(#shadow)"/>
+    
+    <!-- Иконка высоты -->
+    <g transform="translate(360, 110)">
+      <line x1="0" y1="30" x2="0" y2="-10" stroke="#00897b" stroke-width="3"/>
+      <line x1="0" y1="-10" x2="0" y2="-20" stroke="#00897b" stroke-width="3" marker-end="url(#arrowGreen)"/>
+    </g>
+    
+    <!-- Стрелка маркер зеленая -->
+    <defs>
+      <marker id="arrowGreen" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+        <path d="M0,0 L0,6 L9,3 z" fill="#00897b"/>
+      </marker>
+    </defs>
+    
+    <!-- Заголовок -->
+    <text x="360" y="150" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#00695c">Потенциальная энергия</text>
+    
+    <!-- Формула -->
+    <text x="360" y="180" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#00695c">E<sub>п</sub> = mgh</text>
+    
+    <!-- Пример падающего шарика -->
+    <circle cx="360" cy="220" r="15" fill="#80cbc4" stroke="#00897b" stroke-width="2"/>
+    <path d="M 360 220 L 360 250" stroke="#00897b" stroke-width="3" stroke-linecap="round" marker-end="url(#arrowGreen)"/>
+    
+    <!-- Уровень земли -->
+    <line x1="320" y1="250" x2="400" y2="250" stroke="#5d4037" stroke-width="2"/>
+    <text x="360" y="265" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#3e2723">Энергия положения</text>
+  </g>
+  
+  <!-- Внизу дополнительная информация -->
+  <g id="additional-info">
+    <!-- Суммарная энергия -->
+    <rect x="150" y="320" width="200" height="20" rx="10" fill="#ffeb3b" opacity="0.7"/>
+    <text x="250" y="335" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#f57f17">E = E<sub>к</sub> + E<sub>п</sub></text>
+  </g>
+  
+  <!-- Декоративные элементы -->
+  <!-- Молекулы для движения -->
+  <g id="molecules" opacity="0.5">
+    <circle cx="80" cy="180" r="4" fill="#ff6b6b"/>
+    <circle cx="200" cy="190" r="4" fill="#ff6b6b"/>
+    <circle cx="90" cy="240" r="4" fill="#ff6b6b"/>
+    <circle cx="180" cy="260" r="4" fill="#ff6b6b"/>
+  </g>
+  
+  <!-- Энергетические волны для потенциальной энергии -->
+  <g id="waves" opacity="0.5">
+    <path d="M 300 180 Q 320 170 340 180 T 380 180" stroke="#4ecdc4" stroke-width="2" fill="none"/>
+    <path d="M 300 200 Q 320 190 340 200 T 380 200" stroke="#4ecdc4" stroke-width="2" fill="none"/>
+    <path d="M 300 220 Q 320 210 340 220 T 380 220" stroke="#4ecdc4" stroke-width="2" fill="none"/>
+  </g>
+</svg>
